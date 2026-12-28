@@ -4,7 +4,14 @@ Les versions s'écrivent `X.Y.Z-N` : `X.Y.Z` est la version de Diacamma incluse 
 
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
-## [Non publié]
+## [2.7.10-6] - 2026-12-28
+
+Révision de sécurité. Les versions de Diacamma Syndic, Diacamma Asso et Lucterios sont les mêmes que dans 2.7.10-5 : la mise à jour ne lance aucune migration.
+
+### Sécurité
+
+- Django 5.2.20 corrige une injection SQL classée critique (CVE-2026-132092) et une écriture de fichiers (CVE-2026-124827). D'après l'examen du code, Diacamma n'utilise pas les fonctions touchées, mais la mise à jour est recommandée, surtout si l'application est accessible depuis Internet.
+- L'image est reconstruite avec les derniers correctifs de Debian (glibc, OpenSSL, zstd, shadow, krb5).
 
 ### Modifié
 

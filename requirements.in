@@ -24,5 +24,6 @@ psycopg2-binary
 # (30/10/2026) : l'amont n'a donc pas pu la tester. Les versions mineures et
 # correctives restent permises.
 python-dateutil<4   # 4.0 du 01/11/2026, tiré par pandas
-pypdf<7             # 7.0 du 06/11/2026, tiré par factur-x (factures électroniques)
+pypdf<7             # 7.0 du 06/11/2026, tiré par factur-x (factures électroniques) ;
+                    # retient CVE-2026-150312, corrigée en 7.2.0 (.trivyignore.yaml)
 stripe<17           # 17.0 du 11/11/2026, paiement en ligne (diacamma-financial)

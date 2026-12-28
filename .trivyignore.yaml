@@ -7,50 +7,10 @@
 # CONTRIBUTING.md, « Correctifs de sécurité »).
 
 vulnerabilities:
-  # krb5 1.21.3-5+deb13u1, corrigé dans +deb13u2 (analyse du 2026-11-23).
-  # Ces failles touchent le serveur Kerberos (KDC, kadmind), qui n'est pas dans
-  # l'image. Les bibliothèques clientes n'y sont que des dépendances de
-  # libcurl-gnutls, tirée par poppler. Il n'y a ni /etc/krb5.conf ni domaine
-  # Kerberos : rien dans l'image n'utilise Kerberos.
-  - id: CVE-2026-71199
-    statement: "krb5, KDC (CAMMAC) : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-71200
-    statement: "krb5, KDC (PKINIT) : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-107364
-    statement: "krb5, KDC : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112315
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112316
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112317
-    statement: "krb5, KDC : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112318
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112319
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112320
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112321
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112322
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-112323
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-118380
-    statement: "krb5, kadmind : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
-  - id: CVE-2026-119079
-    statement: "krb5, KDC : serveur absent de l'image, Kerberos inutilisé"
-    expired_at: 2027-02-23
+  # pypdf 6.21.4, corrigé dans 7.2.0 seulement, au-delà du plafond de
+  # requirements.in (analyse du 2026-12-28). La faille est dans la lecture des
+  # tables CMap (extraction de texte, champs de formulaire). Diacamma
+  # n'utilise pypdf que pour lire et joindre le XML des factures électroniques.
+  - id: CVE-2026-150312
+    statement: "pypdf, tables CMap : code jamais appelé par Diacamma"
+    expired_at: 2027-03-28

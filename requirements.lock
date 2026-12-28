@@ -17,7 +17,7 @@ diacamma-asso==2.7.10.26100815
 diacamma-financial==2.7.10.26102815
 diacamma-syndic==2.7.10.26102007
 digital-invoice==0.9.6.1793202079
-Django==5.2.19
+Django==5.2.20
 django-filter==26.2
 django-viewflow==2.4.0
 dkimpy==1.1.8
